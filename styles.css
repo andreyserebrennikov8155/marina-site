@@ -338,6 +338,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .creative-text h3 { margin: 14px 0 14px; font-size: 26px; }
 .creative-text p { margin: 0 0 16px; color: var(--muted); }
 .creative-foot { color: var(--accent) !important; font-size: 14px; }
+.creative-foot a { color: inherit; text-decoration: underline; text-decoration-color: rgba(233, 167, 187, 0.45); text-underline-offset: 3px; }
+.creative-foot a:hover { text-decoration-color: var(--accent); }
 .text-link {
   display: inline-block;
   margin-top: 6px;
